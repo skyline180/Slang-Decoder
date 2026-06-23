@@ -1,5 +1,14 @@
 # Slang Decoder
 
+![Python](https://img.shields.io/badge/python-3.8%2B-blue)
+![Status](https://img.shields.io/badge/status-active-success)
+![License](https://img.shields.io/github/license/skyline180/Slang-Decoder)
+![Stars](https://img.shields.io/github/stars/skyline180/Slang-Decoder?style=social)
+![Forks](https://img.shields.io/github/forks/skyline180/Slang-Decoder?style=social)
+![Repo Size](https://img.shields.io/github/repo-size/skyline180/Slang-Decoder)
+![Last Commit](https://img.shields.io/github/last-commit/skyline180/Slang-Decoder)
+
+
 A simple Python project for decoding internet slang.
 
 ## Features
@@ -24,6 +33,8 @@ print(decode_slang("afk"))
 # Away From Keyboard
 ```
 
+
+<!--
 ## Project Structure
 
 ```text
@@ -36,3 +47,4 @@ slang-decoder/
 ├── requirements.txt
 └── .gitignore
 ```
+-->
